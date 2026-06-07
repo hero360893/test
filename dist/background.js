@@ -1,0 +1,1 @@
+chrome.runtime.onInstalled.addListener(()=>{chrome.sidePanel.setPanelBehavior({openPanelOnActionClick:!0});const e={connections:[],widgetHiddenIds:[],theme:"dark"};chrome.storage.local.set({settings:e})});

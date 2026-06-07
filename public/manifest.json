@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "LivePnL Tracker Pro",
+  "version": "2.0",
+  "description": "Floating Document PiP Live PnL Widget with 3D Morph Background",
+  "permissions": [
+    "storage",
+    "sidePanel"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "host_permissions": [
+    "https://api.coindcx.com/*",
+    "https://public.coindcx.com/*"
+  ]
+}
